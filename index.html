@@ -2,6 +2,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="https://sad.adsgram.ai/js/sad.min.js"></script>
 <style>
@@ -16,7 +17,8 @@ body{background:#1a1a2e;color:#fff;font-family:sans-serif;display:flex;flex-dire
 <button id="b1">ЖМИ СЮДА ❤️</button>
 <button id="b2">СМОТРЕТЬ ВСЕ СЕРИИ ▶️</button>
 <script>
-let n=0;
+window.Telegram.WebApp.ready();
+  let n=0;
 document.getElementById('b1').onclick=function(){
 n++;document.getElementById('c').innerText=n;
 if(n>=20){this.style.display='none';document.getElementById('b2').style.display='block';}
