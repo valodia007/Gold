@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://adsgram.ai"></script>
+<style>
+body{background:#1a1a2e;color:#fff;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center}
+#b1{width:170px;height:170px;border-radius:50%;border:none;background:#ff416c;color:#fff;font-size:22px;font-weight:bold;margin:30px;cursor:pointer}
+#b2{display:none;background:#2ecc71;color:#fff;border:none;padding:18px 30px;font-size:18px;font-weight:bold;border-radius:12px;margin:30px;cursor:pointer}
+</style>
+</head>
+<body>
+<h2>Смотри дорамы бесплатно 🎬</h2>
+<p>Клики: <span id="c">0</span> / 20</p>
+<button id="b1">ЖМИ СЮДА ❤️</button>
+<button id="b2">СМОТРЕТЬ ВСЕ СЕРИИ ▶️</button>
+<script>
+let n=0;
+document.getElementById('b1').onclick=function(){
+n++;document.getElementById('c').innerText=n;
+if(n>=20){this.style.display='none';document.getElementById('b2').style.display='block';}
+};
+document.getElementById('b2').onclick=function(){
+try{
+const ad=window.Adsgram.init({blockId:"62415"});
+ad.show().then(()=>window.location.href="https://narto-drama.com").catch(()=>window.location.href="https://narto-drama.com");
+}catch(e){window.location.href="https://narto-drama.com";}
+};
+</script>
+</body>
+</html>
