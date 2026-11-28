@@ -111,7 +111,7 @@
         tg.expand();
 
         const TARGET_CLICKS = 20;
-        const DORAMA_URL = "https://t.me";
+        const DORAMA_URL = "https://narto-drama.com/";
 
         let clicks = 0;
         const countEl = document.getElementById('count');
